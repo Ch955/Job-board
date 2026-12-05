@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T11:54:57+00:00",
+ "generated_at": "2026-12-05T20:27:43+00:00",
  "sources_available": [
   "greenhouse",
   "lever",
@@ -14,35 +14,35 @@
   "role": "Azure Data Engineer"
  },
  "stats": {
-  "total": 916,
-  "new_this_run": 8,
-  "fetched_raw": 6794,
+  "total": 923,
+  "new_this_run": 7,
+  "fetched_raw": 6748,
   "by_source": {
-   "naukri": 392,
-   "linkedin": 514,
+   "naukri": 401,
+   "linkedin": 512,
    "smartrecruiters": 7,
    "lever": 2,
    "ashby": 1
   },
   "dropped": {
-   "irrelevant_title": 6531,
+   "irrelevant_title": 6524,
    "location": 71,
-   "experience": 72,
+   "experience": 63,
    "walk_in": 0,
    "too_old": 0,
    "low_score": 0,
-   "duplicates": 71
+   "duplicates": 55
   },
   "source_runs": {
    "greenhouse": {
     "status": "ok",
-    "count": 5424,
-    "seconds": 3.6
+    "count": 5418,
+    "seconds": 2.5
    },
    "lever": {
     "status": "ok",
     "count": 469,
-    "seconds": 2.1
+    "seconds": 2.0
    },
    "ashby": {
     "status": "ok",
@@ -56,8 +56,14 @@
    },
    "jobspy": {
     "status": "ok",
-    "count": 190,
-    "seconds": 135.7
+    "count": 150,
+    "seconds": 99.7,
+    "warnings": [
+     "linkedin 'azure data engineer': RuntimeError: LinkedIn response status code 429",
+     "linkedin 'databricks data engineer': RuntimeError: LinkedIn response status code 429",
+     "linkedin 'data engineer pyspark': RuntimeError: LinkedIn response status code 429"
+    ],
+    "warning_count": 3
    },
    "adzuna": {
     "status": "disabled",
@@ -85,11 +91,11 @@
  },
  "state": {
   "last_fetched": {
-   "greenhouse": "2026-12-05T11:54:57+00:00",
-   "lever": "2026-12-05T11:54:57+00:00",
-   "ashby": "2026-12-05T11:54:57+00:00",
-   "smartrecruiters": "2026-12-05T11:54:57+00:00",
-   "jobspy": "2026-12-05T11:54:57+00:00",
+   "greenhouse": "2026-12-05T20:27:43+00:00",
+   "lever": "2026-12-05T20:27:43+00:00",
+   "ashby": "2026-12-05T20:27:43+00:00",
+   "smartrecruiters": "2026-12-05T20:27:43+00:00",
+   "jobspy": "2026-12-05T20:27:43+00:00",
    "remotive": "2026-10-25T11:25:57+00:00",
    "arbeitnow": "2026-10-25T11:25:57+00:00"
   }
@@ -134,27 +140,30 @@
  },
  "jobs": [
   {
-   "title": "Data Engineer",
-   "company": "Wissen Technology",
+   "title": "Senior Data Engineer",
+   "company": "Crisil",
    "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-data-engineer-wissen-technology-bengaluru-3-to-8-years-051226010205",
+   "url": "https://www.naukri.com/job-listings-senior-data-engineer-crisil-limited-bengaluru-4-to-7-years-041226031097",
    "source": "naukri",
    "remote": false,
-   "posted_date": "2026-12-05T00:00:00+00:00",
-   "description_snippet": "REQUIRED SKILLS Strong proficiency in Python for data processing, automation, and ETL development. Hands-on experience in SQL, including complex queries, performance tuning, and data modeling. Extensive experience with PySpark for large-scale distributed data processing and transformation. Strong ex",
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "THE TEAM The Customer Intelligence team sits within the Customer Experience organization. We connect customer, product usage, CRM, commercial, support and experience data to create a trusted, scalable view of the customer and enable better decisions across the customer lifecycle. THE IMPACT As a Dat",
    "score": 100,
    "status": "new",
    "matched_keywords": [
+    "ADF",
     "Databricks",
-    "PySpark",
+    "ADLS Gen2",
     "Azure",
     "SQL",
     "ETL/ELT",
     "Python",
-    "Spark",
-    "Data Warehousing",
+    "Azure DevOps",
     "Data Modeling",
-    "Delta Lake"
+    "Power BI",
+    "Git",
+    "Fabric",
+    "Snowflake"
    ],
    "score_breakdown": {
     "title": 25,
@@ -167,17 +176,17 @@
     "location_eligible": true,
     "walk_in": false,
     "walk_in_eligible": true,
-    "years_required": 3,
-    "years_max": 8,
+    "years_required": 4,
+    "years_max": 7,
     "experience_eligible": true,
-    "age_days": 0
+    "age_days": 1
    },
-   "first_seen": "2026-11-08T10:18:47+00:00",
-   "id": "5b7f75a29506",
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "9c49e7965239",
    "contact_emails": [],
    "contact_people": [],
    "outreach": {},
-   "apply_url": "https://www.naukri.com/job-listings-data-engineer-wissen-technology-bengaluru-3-to-8-years-051226010205",
+   "apply_url": "https://www.naukri.com/job-listings-senior-data-engineer-crisil-limited-bengaluru-4-to-7-years-041226031097",
    "apply_type": "unknown",
    "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
    "work_mode": ""
@@ -718,6 +727,54 @@
    "apply_url": "https://ness-usa.ttcportals.com/jobs/18477020-data-engineer-edo",
    "apply_type": "company_site",
    "apply_evidence": "Direct link to ness-usa.ttcportals.com",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Wissen Technology",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-wissen-technology-bengaluru-3-to-8-years-051226010205",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-05T00:00:00+00:00",
+   "description_snippet": "REQUIRED SKILLS Strong proficiency in Python for data processing, automation, and ETL development. Hands-on experience in SQL, including complex queries, performance tuning, and data modeling. Extensive experience with PySpark for large-scale distributed data processing and transformation. Strong ex",
+   "score": 97,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "PySpark",
+    "Azure",
+    "SQL",
+    "ETL/ELT",
+    "Python",
+    "Data Warehousing",
+    "Data Modeling",
+    "Delta Lake"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 32,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 8,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-11-08T10:18:47+00:00",
+   "id": "5b7f75a29506",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-data-engineer-wissen-technology-bengaluru-3-to-8-years-051226010205",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
    "work_mode": ""
   },
   {
@@ -1624,12 +1681,12 @@
   {
    "title": "Data Engineer-Data Platforms-Azure",
    "company": "IBM",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4462213635",
-   "source": "linkedin",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-data-platforms-azure-ibm-india-pvt-limited-bengaluru-18-to-20-years-041226924097",
+   "source": "naukri",
    "remote": false,
    "posted_date": "2026-12-04T00:00:00+00:00",
-   "description_snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You’ll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red",
+   "description_snippet": "Your Role and Responsibilities: As a Data Engineer specializing in Data Platforms on Azure, you will advise on, develop, and maintain data engineering solutions on the Azure Cloud ecosystem. You will design, build, and operate batch and real-time data pipelines using various Azure services. Your Pri",
    "score": 95,
    "status": "new",
    "matched_keywords": [
@@ -1668,10 +1725,10 @@
    "contact_emails": [],
    "contact_people": [],
    "outreach": {},
-   "apply_url": "https://www.linkedin.com/jobs/view/4462213635",
-   "apply_type": "unknown",
-   "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
-   "work_mode": "hybrid"
+   "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140872&source=JB_Naukri",
+   "apply_type": "company_site",
+   "apply_evidence": "Direct link to careers.ibm.com",
+   "work_mode": ""
   },
   {
    "title": "Data Engineer (Databricks)",
@@ -7550,7 +7607,7 @@
     "years_required": 4,
     "years_max": 6,
     "experience_eligible": true,
-    "age_days": 24
+    "age_days": 25
    },
    "first_seen": "2026-11-10T14:51:29+00:00",
    "id": "c216fe56b2fb",
@@ -9091,7 +9148,7 @@
     "years_required": 2,
     "years_max": 5,
     "experience_eligible": true,
-    "age_days": 15
+    "age_days": 16
    },
    "first_seen": "2026-11-19T20:34:19+00:00",
    "id": "affd32eb66ea",
@@ -9691,6 +9748,52 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4488233331",
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Barclays",
+   "location": "Pune, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-barclays-shared-services-pune-1-to-7-years-041226502112",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "Join us as Data Engineer at Barclays where you will spearhead the evolution of our infrastructure and deployment of pipelines, driving innovation and operational excellence. You will harness cutting-edge technology to build and manage robust, scalable and secure infrastructure, ensuring seamless del",
+   "score": 88,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "SQL",
+    "Python",
+    "Spark",
+    "Azure DevOps",
+    "Data Warehousing",
+    "Data Governance"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 23,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Pune",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 1,
+    "years_max": 7,
+    "experience_eligible": true,
+    "age_days": 1
+   },
+   "first_seen": "2026-10-23T21:20:29+00:00",
+   "id": "c65c554899d4",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://search.jobs.barclays/job/pune/data-engineer/13015/104089798576",
+   "apply_type": "company_site",
+   "apply_evidence": "Direct link to search.jobs.barclays",
    "work_mode": ""
   },
   {
@@ -14818,7 +14921,7 @@
     "years_required": 3,
     "years_max": 6,
     "experience_eligible": true,
-    "age_days": 15
+    "age_days": 16
    },
    "first_seen": "2026-10-23T10:30:06+00:00",
    "id": "451e6e6903a9",
@@ -20415,7 +20518,7 @@
     "years_required": 3,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 11
+    "age_days": 12
    },
    "first_seen": "2026-12-02T15:07:00+00:00",
    "id": "88581dc77468",
@@ -20851,6 +20954,52 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4486224651",
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Agentic Data Governance Engineer",
+   "company": "Deloitte Shared Services India",
+   "location": "Pune, Bengaluru, Delhi / NCR, India",
+   "url": "https://www.naukri.com/job-listings-agentic-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226031082",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-05T00:00:00+00:00",
+   "description_snippet": "Agentic Data Governance Engineer Experience: 4 to 12 years Designations: Consultant or Senior Consultant or Manager Team: Engineering, Data & AI Your work profile As part of our Engineering and AI team, you will build and operate technical governance controls for AI agents, generative AI application",
+   "score": 77,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "Azure",
+    "SQL",
+    "Python",
+    "Azure DevOps",
+    "Data Governance",
+    "Git"
+   ],
+   "score_breakdown": {
+    "title": 15,
+    "skills": 22,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 4,
+    "years_max": 12,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-03T17:17:28+00:00",
+   "id": "50f30881f23e",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-agentic-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226031082",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
    "work_mode": ""
   },
   {
@@ -21887,49 +22036,47 @@
    "work_mode": "onsite"
   },
   {
-   "title": "Agentic Data Governance Engineer",
-   "company": "Deloitte Shared Services India",
-   "location": "Pune, Bengaluru, Delhi / NCR, India",
-   "url": "https://www.naukri.com/job-listings-agentic-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226031082",
+   "title": "Founding Data Pipeline Engineer",
+   "company": "Polopan",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-founding-data-pipeline-engineer-polopan-bengaluru-3-to-7-years-041226500073",
    "source": "naukri",
    "remote": false,
-   "posted_date": "2026-12-03T00:00:00+00:00",
-   "description_snippet": "Agentic Data Governance Engineer Experience: 4 to 12 years Designations: Consultant or Senior Consultant or Manager Team: Engineering, Data & AI Your work profile As part of our Engineering and AI team, you will build and operate technical governance controls for AI agents, generative AI application",
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "Job Summary Founding Data Pipeline Engineer PoloPan ingests product feeds from hundreds of fashion brands and marketplaces. Every merchant structures their catalog differently, with inconsistent titles, missing attributes, broken variant trees, and frequent stock changes. Our search, outfit assembly",
    "score": 75,
    "status": "new",
    "matched_keywords": [
-    "Databricks",
-    "Azure",
     "SQL",
+    "ETL/ELT",
     "Python",
-    "Azure DevOps",
-    "Data Governance",
-    "Git"
+    "Data Warehousing",
+    "Data Modeling"
    ],
    "score_breakdown": {
-    "title": 15,
-    "skills": 22,
+    "title": 20,
+    "skills": 15,
     "location": 20,
     "experience": 10,
-    "recency": 8,
+    "recency": 10,
     "penalty": 0,
     "location_label": "Bangalore",
     "location_eligible": true,
     "walk_in": false,
     "walk_in_eligible": true,
-    "years_required": 4,
-    "years_max": 12,
+    "years_required": 3,
+    "years_max": 7,
     "experience_eligible": true,
-    "age_days": 2
+    "age_days": 1
    },
-   "first_seen": "2026-12-03T17:17:28+00:00",
-   "id": "50f30881f23e",
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "f5ff275147c9",
    "contact_emails": [],
    "contact_people": [],
    "outreach": {},
-   "apply_url": "https://www.naukri.com/job-listings-agentic-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226031082",
-   "apply_type": "unknown",
-   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "apply_url": "https://polopan.com/careers/founding-data-pipeline-engineer",
+   "apply_type": "company_site",
+   "apply_evidence": "Direct link to polopan.com",
    "work_mode": ""
   },
   {
@@ -23384,6 +23531,52 @@
    "work_mode": "remote"
   },
   {
+   "title": "Collibra Data Governance Engineer",
+   "company": "Deloitte Shared Services India",
+   "location": "Pune, Bengaluru, Delhi / NCR, India",
+   "url": "https://www.naukri.com/job-listings-collibra-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226032583",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-05T00:00:00+00:00",
+   "description_snippet": "Collibra Data Governance Engineer Experience: 4 to 12 years Designations: Consultant or Senior Consultant or Manager Team: Data Engineering Your work profile As part of our Engineering and AI team, you will configure, extend, integrate, deploy, and support enterprise data governance solutions using",
+   "score": 73,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "SQL",
+    "ETL/ELT",
+    "Power BI",
+    "Data Governance",
+    "Snowflake",
+    "dbt"
+   ],
+   "score_breakdown": {
+    "title": 15,
+    "skills": 18,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 4,
+    "years_max": 12,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-03T17:17:28+00:00",
+   "id": "88da28e0750b",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-collibra-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226032583",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
    "title": "Founding Data Pipeline Engineer",
    "company": "Polopan",
    "location": "Gurugram, Bengaluru, India",
@@ -23871,6 +24064,47 @@
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
    "work_mode": ""
+  },
+  {
+   "title": "Data Engineer",
+   "company": "TEOCO",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-teoco-bengaluru-3-to-5-years-041226025129",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "Role & responsibilities TEOCOs Bangalore audit team is seeking a smart, self-motivated analytical candidate for a position as a Data Engineer . This is a great opportunity to learn telecom and to develop coding and programming skills. Based on user requirements, the candidate will create automated a",
+   "score": 72,
+   "status": "new",
+   "matched_keywords": [
+    "SQL",
+    "Python"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 7,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 5,
+    "experience_eligible": true,
+    "age_days": 1
+   },
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "75efe4c65b5f",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-data-engineer-teoco-bengaluru-3-to-5-years-041226025129",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": "hybrid"
   },
   {
    "title": "Data Engineer – Databricks, PySpark & GCP (BigQuery) - Remote/ WFH",
@@ -24487,52 +24721,6 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4498296163",
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
-   "work_mode": ""
-  },
-  {
-   "title": "Collibra Data Governance Engineer",
-   "company": "Deloitte Shared Services India",
-   "location": "Pune, Bengaluru, Delhi / NCR, India",
-   "url": "https://www.naukri.com/job-listings-collibra-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226032583",
-   "source": "naukri",
-   "remote": false,
-   "posted_date": "2026-12-03T00:00:00+00:00",
-   "description_snippet": "Collibra Data Governance Engineer Experience: 4 to 12 years Designations: Consultant or Senior Consultant or Manager Team: Data Engineering Your work profile As part of our Engineering and AI team, you will configure, extend, integrate, deploy, and support enterprise data governance solutions using",
-   "score": 71,
-   "status": "new",
-   "matched_keywords": [
-    "Databricks",
-    "SQL",
-    "ETL/ELT",
-    "Power BI",
-    "Data Governance",
-    "Snowflake",
-    "dbt"
-   ],
-   "score_breakdown": {
-    "title": 15,
-    "skills": 18,
-    "location": 20,
-    "experience": 10,
-    "recency": 8,
-    "penalty": 0,
-    "location_label": "Bangalore",
-    "location_eligible": true,
-    "walk_in": false,
-    "walk_in_eligible": true,
-    "years_required": 4,
-    "years_max": 12,
-    "experience_eligible": true,
-    "age_days": 2
-   },
-   "first_seen": "2026-12-03T17:17:28+00:00",
-   "id": "88da28e0750b",
-   "contact_emails": [],
-   "contact_people": [],
-   "outreach": {},
-   "apply_url": "https://www.naukri.com/job-listings-collibra-data-governance-engineer-deloitte-shared-services-india-pune-bengaluru-delhi-ncr-4-to-9-years-031226032583",
-   "apply_type": "unknown",
-   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
    "work_mode": ""
   },
   {
@@ -25520,6 +25708,47 @@
    "work_mode": ""
   },
   {
+   "title": "Data Engineer-Data Platforms-Databricks",
+   "company": "IBM",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-data-platforms-databricks-ibm-india-pvt-limited-bengaluru-16-to-18-years-041226924062",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "Your Role and Responsibilities: As a Data Engineer specializing in Data Platforms-Databricks, you will play a critical role in building and enhancing the Databricks platform for client's Data and AI use cases. This role involves implementing Data and AI use cases on the Databricks platform, requirin",
+   "score": 68,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "Data Migration"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 8,
+    "location": 20,
+    "experience": 5,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": null,
+    "years_max": null,
+    "experience_eligible": true,
+    "age_days": 1
+   },
+   "first_seen": "2026-11-02T21:42:20+00:00",
+   "id": "fca46c16a626",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139377&source=JB_Naukri",
+   "apply_type": "company_site",
+   "apply_evidence": "Direct link to careers.ibm.com",
+   "work_mode": ""
+  },
+  {
    "title": "Software Engineer III-Databricks, AI/ML, PySpark, Pythonn",
    "company": "JPMorganChase",
    "location": "Hyderabad, Telangana, India",
@@ -25640,50 +25869,6 @@
    "apply_url": "https://ats.mlopssol.com/careers/index.php?m=careers&p=showJob&ID=1784",
    "apply_type": "company_site",
    "apply_evidence": "Direct link to ats.mlopssol.com",
-   "work_mode": ""
-  },
-  {
-   "title": "Data Engineer-Data Platforms-Databricks",
-   "company": "IBM",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-data-engineer-data-platforms-databricks-ibm-india-pvt-limited-bengaluru-22-to-25-years-251126917450",
-   "source": "naukri",
-   "remote": false,
-   "posted_date": "2026-11-25T00:00:00+00:00",
-   "description_snippet": "Your Role and Responsibilities: As a Data Engineer specializing in Data Platforms-Databricks, you will play a critical role in building and enhancing the Databricks platform for client's Data and AI use cases. This position is responsible for implementing Data and AI use cases on the Databricks plat",
-   "score": 68,
-   "status": "new",
-   "matched_keywords": [
-    "Databricks",
-    "ETL/ELT",
-    "Data Warehousing",
-    "Data Migration",
-    "Data Governance"
-   ],
-   "score_breakdown": {
-    "title": 25,
-    "skills": 15,
-    "location": 20,
-    "experience": 5,
-    "recency": 3,
-    "penalty": 0,
-    "location_label": "Bangalore",
-    "location_eligible": true,
-    "walk_in": false,
-    "walk_in_eligible": true,
-    "years_required": null,
-    "years_max": null,
-    "experience_eligible": true,
-    "age_days": 10
-   },
-   "first_seen": "2026-11-02T21:42:20+00:00",
-   "id": "fca46c16a626",
-   "contact_emails": [],
-   "contact_people": [],
-   "outreach": {},
-   "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=143462&source=JB_Naukri",
-   "apply_type": "company_site",
-   "apply_evidence": "Direct link to careers.ibm.com",
    "work_mode": ""
   },
   {
@@ -27606,6 +27791,101 @@
    "work_mode": ""
   },
   {
+   "title": "Data Engineer - Apache Airflow",
+   "company": "Infosys",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-apache-airflow-infosys-hyderabad-3-to-5-years-041226030861",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "Roles & Responsibilities Design, develop, and maintain scalable ETL/data integration pipelines. Build and manage workflow orchestration using Apache Airflow (DAG development, scheduling, monitoring, troubleshooting). Develop and optimize data pipelines on AWS services such as S3, Glue, Lambda, and R",
+   "score": 64,
+   "status": "new",
+   "matched_keywords": [
+    "SQL",
+    "ETL/ELT",
+    "Azure DevOps",
+    "Airflow"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 11,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": -12,
+    "location_label": "Hyderabad",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 5,
+    "experience_eligible": true,
+    "age_days": 1
+   },
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "b468b23a4f72",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-data-engineer-apache-airflow-infosys-hyderabad-3-to-5-years-041226030861",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer - BI-BBJF",
+   "company": "Bounteous",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-bi-bbjf-bounteous-bengaluru-3-to-6-years-041226021815",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-04T00:00:00+00:00",
+   "description_snippet": "Warm Greetings from bounteous X Accolitel!! We are looking for Data Engineer PFB Job Details: Job Location: Bangalore Job Type : Permanent Experience : 3 Plus Job Description Design, develop, and manage scalable ETL pipelines using any ETL tools like informatica, talend, Alteryx etc Build and mainta",
+   "score": 64,
+   "status": "new",
+   "matched_keywords": [
+    "ETL/ELT",
+    "Python",
+    "Azure DevOps",
+    "Git",
+    "Snowflake"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 11,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": -12,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 6,
+    "experience_eligible": true,
+    "age_days": 1
+   },
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "04ddab6e1cf5",
+   "contact_emails": [
+    "sayali.patil@bounteous.com"
+   ],
+   "contact_people": [
+    {
+     "email": "sayali.patil@bounteous.com",
+     "name": "Sayali Patil",
+     "source": "posting"
+    }
+   ],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-data-engineer-bi-bbjf-bounteous-bengaluru-3-to-6-years-041226021815",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
    "title": "Azure Data Engineer",
    "company": "Talentmatics",
    "location": "Mumbai Metropolitan Region",
@@ -28110,6 +28390,48 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4497500684",
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Lead Databricks Engineer (Senior Software Engineer II)",
+   "company": "Nielsen",
+   "location": "Mumbai, India",
+   "url": "https://www.naukri.com/job-listings-lead-databricks-engineer-senior-software-engineer-ii-nielsen-sports-mumbai-3-to-7-years-031226502618",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-03T00:00:00+00:00",
+   "description_snippet": "from workspace and Unity Catalog design to cost governance and platform reliability. This role sits at the intersection of platform engineering and data governance: you will define the guardrails, standards, and reusable patterns that let every engineering and analytics team build confidently on a s",
+   "score": 63,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "Azure",
+    "Data Governance"
+   ],
+   "score_breakdown": {
+    "title": 22,
+    "skills": 11,
+    "location": 20,
+    "experience": 10,
+    "recency": 8,
+    "penalty": -8,
+    "location_label": "Mumbai",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 7,
+    "experience_eligible": true,
+    "age_days": 2
+   },
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "007805556e20",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017176926",
+   "apply_type": "company_site",
+   "apply_evidence": "Employer's careers portal (smartrecruiters.com)",
    "work_mode": ""
   },
   {
@@ -30291,44 +30613,6 @@
    "work_mode": ""
   },
   {
-   "title": "Data Engineer",
-   "company": "Barclays",
-   "location": "Pune Division, Maharashtra, India",
-   "url": "https://www.linkedin.com/jobs/view/4495461238",
-   "source": "linkedin",
-   "remote": false,
-   "posted_date": "2026-12-04T00:00:00+00:00",
-   "description_snippet": "",
-   "score": 60,
-   "status": "new",
-   "matched_keywords": [],
-   "score_breakdown": {
-    "title": 25,
-    "skills": 0,
-    "location": 20,
-    "experience": 5,
-    "recency": 10,
-    "penalty": 0,
-    "location_label": "Pune",
-    "location_eligible": true,
-    "walk_in": false,
-    "walk_in_eligible": true,
-    "years_required": null,
-    "years_max": null,
-    "experience_eligible": true,
-    "age_days": 1
-   },
-   "first_seen": "2026-10-23T21:20:29+00:00",
-   "id": "c65c554899d4",
-   "contact_emails": [],
-   "contact_people": [],
-   "outreach": {},
-   "apply_url": "https://www.linkedin.com/jobs/view/4495461238",
-   "apply_type": "unknown",
-   "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
-   "work_mode": ""
-  },
-  {
    "title": "Senior Data Engineer - Pune",
    "company": "Capco",
    "location": "Pune City, Maharashtra, India",
@@ -31340,6 +31624,47 @@
    "apply_url": "https://fil.wd3.myworkdayjobs.com/en-US/001/job/FIL-Bengaluru-Office/Distinguished-Data-Engineer_J70766-1?locationCountry=c4f78be1a8f14da0ab49ce1162348a5e/apply/applyManually?source=Naukri",
    "apply_type": "company_site",
    "apply_evidence": "Employer's careers portal (myworkdayjobs.com)",
+   "work_mode": ""
+  },
+  {
+   "title": "Lead Databricks Engineer (Senior Software Engineer II)",
+   "company": "Nielsen",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-lead-databricks-engineer-senior-software-engineer-ii-nielsen-sports-bengaluru-3-to-7-years-031226502617",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-03T00:00:00+00:00",
+   "description_snippet": "from workspace and Unity Catalog design to cost governance and platform reliability. This role sits at the intersection of platform engineering and data governance: you will define the guardrails, standards, and reusable patterns that let every engineering and analytics team build confidently on a s",
+   "score": 59,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "Data Governance"
+   ],
+   "score_breakdown": {
+    "title": 22,
+    "skills": 7,
+    "location": 20,
+    "experience": 10,
+    "recency": 8,
+    "penalty": -8,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 7,
+    "experience_eligible": true,
+    "age_days": 2
+   },
+   "first_seen": "2026-12-05T20:27:43+00:00",
+   "id": "6e1772f6bc7b",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017177016",
+   "apply_type": "company_site",
+   "apply_evidence": "Employer's careers portal (smartrecruiters.com)",
    "work_mode": ""
   },
   {
