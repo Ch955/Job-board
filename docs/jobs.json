@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T05:49:24+00:00",
+ "generated_at": "2026-12-17T12:59:27+00:00",
  "sources_available": [
   "greenhouse",
   "lever",
@@ -14,21 +14,21 @@
   "role": "Azure Data Engineer"
  },
  "stats": {
-  "total": 868,
-  "new_this_run": 1,
-  "fetched_raw": 6616,
+  "total": 873,
+  "new_this_run": 5,
+  "fetched_raw": 6624,
   "by_source": {
-   "naukri": 416,
+   "naukri": 421,
    "linkedin": 442,
    "smartrecruiters": 8,
    "lever": 1,
    "ashby": 1
   },
   "dropped": {
-   "irrelevant_title": 6388,
+   "irrelevant_title": 6401,
    "location": 72,
-   "experience": 79,
-   "walk_in": 0,
+   "experience": 75,
+   "walk_in": 1,
    "too_old": 1,
    "low_score": 0,
    "duplicates": 46
@@ -36,28 +36,28 @@
   "source_runs": {
    "greenhouse": {
     "status": "ok",
-    "count": 5282,
-    "seconds": 1.9
+    "count": 5285,
+    "seconds": 2.0
    },
    "lever": {
     "status": "ok",
-    "count": 474,
+    "count": 477,
     "seconds": 0.6
    },
    "ashby": {
     "status": "ok",
-    "count": 687,
-    "seconds": 0.4
+    "count": 689,
+    "seconds": 0.3
    },
    "smartrecruiters": {
     "status": "ok",
     "count": 23,
-    "seconds": 5.1
+    "seconds": 4.8
    },
    "jobspy": {
     "status": "ok",
     "count": 150,
-    "seconds": 96.9,
+    "seconds": 108.2,
     "warnings": [
      "linkedin 'azure data engineer': RuntimeError: LinkedIn response status code 429",
      "linkedin 'databricks data engineer': RuntimeError: LinkedIn response status code 429",
@@ -91,11 +91,11 @@
  },
  "state": {
   "last_fetched": {
-   "greenhouse": "2026-12-17T05:49:24+00:00",
-   "lever": "2026-12-17T05:49:24+00:00",
-   "ashby": "2026-12-17T05:49:24+00:00",
-   "smartrecruiters": "2026-12-17T05:49:24+00:00",
-   "jobspy": "2026-12-17T05:49:24+00:00",
+   "greenhouse": "2026-12-17T12:59:27+00:00",
+   "lever": "2026-12-17T12:59:27+00:00",
+   "ashby": "2026-12-17T12:59:27+00:00",
+   "smartrecruiters": "2026-12-17T12:59:27+00:00",
+   "jobspy": "2026-12-17T12:59:27+00:00",
    "remotive": "2026-10-25T11:25:57+00:00",
    "arbeitnow": "2026-10-25T11:25:57+00:00"
   }
@@ -139,6 +139,118 @@
   }
  },
  "jobs": [
+  {
+   "title": "Azure Data Engineer",
+   "company": "Evoke Technologies",
+   "location": "Hyderabad, 3 days, India",
+   "url": "https://www.naukri.com/job-listings-azure-data-engineer-evoke-technologies-hyderabad-3-days-3-to-5-years-171226019521",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-17T00:00:00+00:00",
+   "description_snippet": "Required Skill Set: Microsoft Fabric Implementation Azure Data Factory ( ADF ) Azure Synapse Analytics PySpark SQL Power BI ( Optional ) Data bricks (good to have) Role & responsibilities Microsoft Fabric (OneLake, Data Factory, etc.) Azure Synapse Analytics (Dedicated & Serverless) Data Modeling (D",
+   "score": 100,
+   "status": "new",
+   "matched_keywords": [
+    "ADF",
+    "Databricks",
+    "PySpark",
+    "ADLS Gen2",
+    "Azure",
+    "SQL",
+    "ETL/ELT",
+    "Spark",
+    "Data Modeling",
+    "Power BI",
+    "Azure Security",
+    "Synapse",
+    "Fabric"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 35,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Hyderabad",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 5,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-17T12:59:27+00:00",
+   "id": "fe4bfc4c658f",
+   "contact_emails": [
+    "rkarade@evoketechnologies.com"
+   ],
+   "contact_people": [
+    {
+     "email": "rkarade@evoketechnologies.com",
+     "name": "",
+     "source": ""
+    }
+   ],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-azure-data-engineer-evoke-technologies-hyderabad-3-days-3-to-5-years-171226019521",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Fractal Analytics",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-fractal-analytics-ltd-bengaluru-4-to-7-years-171226501823",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-17T00:00:00+00:00",
+   "description_snippet": "Its fun to work in a company where people truly BELIEVE in what they are doing! Were committed to bringing passion and customer focus to the business. Job Description 4-7 years of experience in Data Engineering, Data Warehousing, or Big Data development. Strong proficiency in SQL and Python for data",
+   "score": 100,
+   "status": "new",
+   "matched_keywords": [
+    "ADF",
+    "Databricks",
+    "Azure",
+    "SQL",
+    "ETL/ELT",
+    "Python",
+    "Spark",
+    "Azure DevOps",
+    "Data Warehousing",
+    "Data Modeling",
+    "Data Governance",
+    "Synapse",
+    "Snowflake"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 35,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 4,
+    "years_max": 7,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-17T12:59:27+00:00",
+   "id": "0cd1780b3e6d",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru/Data-Engineer_SR-49311?locations=7edfb62955d310014b6351f083a60000&locations=7babd3b910a21000e841d1c78e770000&locations=4fedd31659ec01018833886e5c060000&locations=4fedd31659ec01018833637cbf900000&locations=ce4e62e669131000e2dc7e2e78a50000&locations=7edfb62955d310014b634f88574d0000&locations=4fedd31659ec010188335e09918c0000",
+   "apply_type": "company_site",
+   "apply_evidence": "Employer's careers portal (myworkdayjobs.com)",
+   "work_mode": ""
+  },
   {
    "title": "Data Engineer - Consumer",
    "company": "Labcorp",
@@ -198,11 +310,11 @@
    "title": "Data Engineer",
    "company": "Atqor",
    "location": "Ahmedabad, India",
-   "url": "https://www.naukri.com/job-listings-data-engineer-atqor-ahmedabad-2-to-4-years-101226039346",
+   "url": "https://www.naukri.com/job-listings-data-engineer-atqor-ahmedabad-3-to-6-years-301126008217",
    "source": "naukri",
    "remote": false,
    "posted_date": "2026-12-16T00:00:00+00:00",
-   "description_snippet": "About atQor atQor is a Microsoft-focused technology services company delivering innovative solutions across Cloud, Data, AI, and Security to clients in the USA, Canada, and India. We hold all six Microsoft Solutions Partner designations and Azure Expert MSP status. atQor has also announced its recog",
+   "description_snippet": "Dear Candidate, Greetings from atQor! We're hiring an experienced Data Engineer with strong hands-on Azure Data Platform and Databricks skills to support a global client. If your profile fits, we'd like to hear from you. Position Overview Role: Data Engineer Location: Ahmedabad Experience: 4 to 5 ye",
    "score": 100,
    "status": "new",
    "matched_keywords": [
@@ -212,17 +324,13 @@
     "ADLS Gen2",
     "Azure",
     "SQL",
-    "Incremental Load",
-    "ETL/ELT",
     "Python",
     "Spark",
-    "Data Modeling",
-    "Power BI",
-    "Data Governance",
+    "Azure DevOps",
+    "Azure Security",
     "Git",
-    "Delta Lake",
-    "Fabric",
-    "Snowflake"
+    "Synapse",
+    "Delta Lake"
    ],
    "score_breakdown": {
     "title": 25,
@@ -235,8 +343,8 @@
     "location_eligible": true,
     "walk_in": false,
     "walk_in_eligible": true,
-    "years_required": 2,
-    "years_max": 4,
+    "years_required": 4,
+    "years_max": 5,
     "experience_eligible": true,
     "age_days": 1
    },
@@ -253,10 +361,10 @@
     }
    ],
    "outreach": {},
-   "apply_url": "https://www.naukri.com/job-listings-data-engineer-atqor-ahmedabad-2-to-4-years-101226039346",
+   "apply_url": "https://www.naukri.com/job-listings-data-engineer-atqor-ahmedabad-3-to-6-years-301126008217",
    "apply_type": "unknown",
    "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
-   "work_mode": "onsite"
+   "work_mode": ""
   },
   {
    "title": "Fabric Data Engineer",
@@ -1008,6 +1116,57 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4500943796",
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copeland",
+   "location": "Mohali, Pune, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-copeland-mohali-pune-3-to-5-years-171226504239",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-17T00:00:00+00:00",
+   "description_snippet": "About Us We are a global climate technologies company engineered for sustainability. We create sustainable and efficient residential, commercial and industrial spaces through HVACR technologies. We protect temperature-sensitive goods throughout the cold chain. And we bring comfort to people globally",
+   "score": 97,
+   "status": "new",
+   "matched_keywords": [
+    "ADF",
+    "Azure",
+    "SQL",
+    "Incremental Load",
+    "ETL/ELT",
+    "Python",
+    "Data Warehousing",
+    "Data Modeling",
+    "Data Governance",
+    "Git",
+    "Snowflake",
+    "dbt"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 32,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Pune",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 5,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-17T12:59:27+00:00",
+   "id": "5416d95c6339",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://copeland.wd5.myworkdayjobs.com/en-US/Copeland_External_Careers_Page/job/Mohali-India/Data-Engineer_JR120319",
+   "apply_type": "company_site",
+   "apply_evidence": "Employer's careers portal (myworkdayjobs.com)",
    "work_mode": ""
   },
   {
@@ -4225,7 +4384,7 @@
     "years_required": 3,
     "years_max": 6,
     "experience_eligible": true,
-    "age_days": 2
+    "age_days": 3
    },
    "first_seen": "2026-10-23T10:30:06+00:00",
    "id": "451e6e6903a9",
@@ -11351,7 +11510,7 @@
     "years_required": 2,
     "years_max": 4,
     "experience_eligible": true,
-    "age_days": 20
+    "age_days": 21
    },
    "first_seen": "2026-11-26T16:52:05+00:00",
    "id": "30a2d0132d3f",
@@ -12488,6 +12647,53 @@
    "apply_url": "https://www.naukri.com/job-listings-data-engineer-larsen-toubro-l-t-bengaluru-4-to-6-years-171126013168",
    "apply_type": "unknown",
    "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "DE-Cloud Data Platform Engineer",
+   "company": "EY",
+   "location": "Chennai, India",
+   "url": "https://www.naukri.com/job-listings-de-cloud-data-platform-engineer-ernst-young-chennai-4-to-8-years-161226502503",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-16T00:00:00+00:00",
+   "description_snippet": "At EY, you ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional exper",
+   "score": 84,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "Azure",
+    "Python",
+    "Azure DevOps",
+    "SHIR / Hybrid",
+    "Data Governance",
+    "Git",
+    "Kafka"
+   ],
+   "score_breakdown": {
+    "title": 22,
+    "skills": 22,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "India",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 4,
+    "years_max": 8,
+    "experience_eligible": true,
+    "age_days": 1
+   },
+   "first_seen": "2026-12-17T12:59:27+00:00",
+   "id": "89aa750e96fe",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://careers.ey.com/ey/job/Chennai-DE-Cloud-Data-Platform-Engineer-GDSN02-TN-600032/1466127633/",
+   "apply_type": "company_site",
+   "apply_evidence": "Direct link to careers.ey.com",
    "work_mode": ""
   },
   {
@@ -13747,12 +13953,56 @@
   },
   {
    "title": "Data Engineer",
+   "company": "Eedas Analytics",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-data-engineer-eedas-analytics-pvt-ltd-hyderabad-2-to-5-years-171226500720",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-17T00:00:00+00:00",
+   "description_snippet": "Design and develop scalable data pipelines and architectures on Snowflake, Databricks, Azure, or AWS. Collaborate with cross-functional teams to identify and prioritize project requirements. Develop and maintain large-scale data warehouses and data lakes. Ensure data quality and integrity by impleme",
+   "score": 82,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks",
+    "Azure",
+    "Python",
+    "Data Warehousing",
+    "Snowflake"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 17,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Hyderabad",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 2,
+    "years_max": 5,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-17T12:59:27+00:00",
+   "id": "41257633cc14",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://eedasanalytics.com/careers/",
+   "apply_type": "company_site",
+   "apply_evidence": "Direct link to eedasanalytics.com",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer",
    "company": "Smart Ims",
    "location": "Bengaluru, India",
    "url": "https://www.naukri.com/job-listings-data-engineer-smart-ims-bengaluru-3-to-6-years-240926029552",
    "source": "naukri",
    "remote": false,
-   "posted_date": "2026-12-16T00:00:00+00:00",
+   "posted_date": "2026-12-17T00:00:00+00:00",
    "description_snippet": "Hi Professional, I am writing to let you know regarding a job opportunity as Data Engineer ” with “ One of the largest E-commerce platform company ”. Mentioned is the job description for your review. Job Title: Data Engineer Location: Bangalore Employment Type: Full-Time Job Description: 3-5 Years o",
    "score": 82,
    "status": "new",
@@ -13783,7 +14033,7 @@
     "years_required": 3,
     "years_max": 5,
     "experience_eligible": true,
-    "age_days": 1
+    "age_days": 0
    },
    "first_seen": "2026-10-23T21:20:29+00:00",
    "id": "01299614d7ad",
@@ -18352,7 +18602,7 @@
     "years_required": 3,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 23
+    "age_days": 24
    },
    "first_seen": "2026-12-02T15:07:00+00:00",
    "id": "88581dc77468",
@@ -21409,50 +21659,6 @@
    "work_mode": ""
   },
   {
-   "title": "Senior BI, Data & AI Engineer",
-   "company": "NielsenIQ",
-   "location": "Vadodara, GJ, India",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167128400",
-   "source": "smartrecruiters",
-   "remote": false,
-   "posted_date": "2026-12-15T10:45:05+00:00",
-   "description_snippet": "About the role As a Senior BI, Data & AI Engineer, you will join an international team with diverse profiles and skills, focused on the design and development of technology products that enhance our clients’ analysis and support data-driven decision-making. You will work with the latest Business Int",
-   "score": 69,
-   "status": "new",
-   "matched_keywords": [
-    "Azure",
-    "SQL",
-    "Python",
-    "Power BI",
-    "Git"
-   ],
-   "score_breakdown": {
-    "title": 15,
-    "skills": 14,
-    "location": 20,
-    "experience": 10,
-    "recency": 10,
-    "penalty": 0,
-    "location_label": "India",
-    "location_eligible": true,
-    "walk_in": false,
-    "walk_in_eligible": true,
-    "years_required": 3,
-    "years_max": null,
-    "experience_eligible": true,
-    "age_days": 1
-   },
-   "first_seen": "2026-12-15T11:59:38+00:00",
-   "id": "ea3bfc4697a8",
-   "contact_emails": [],
-   "contact_people": [],
-   "outreach": {},
-   "apply_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167128400",
-   "apply_type": "company_site",
-   "apply_evidence": "Employer's careers portal (SmartRecruiters)",
-   "work_mode": ""
-  },
-  {
    "title": "Databricks + Gen AI Data Engineer - Banking Domain",
    "company": "PwC Acceleration Center India",
    "location": "Pune, Gurugram, Bengaluru, India",
@@ -22136,7 +22342,7 @@
     "years_required": null,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 8
+    "age_days": 9
    },
    "first_seen": "2026-11-24T13:40:21+00:00",
    "id": "060335d68629",
@@ -22721,6 +22927,50 @@
    "work_mode": ""
   },
   {
+   "title": "Senior BI, Data & AI Engineer",
+   "company": "NielsenIQ",
+   "location": "Vadodara, GJ, India",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167128400",
+   "source": "smartrecruiters",
+   "remote": false,
+   "posted_date": "2026-12-15T10:45:05+00:00",
+   "description_snippet": "About the role As a Senior BI, Data & AI Engineer, you will join an international team with diverse profiles and skills, focused on the design and development of technology products that enhance our clients’ analysis and support data-driven decision-making. You will work with the latest Business Int",
+   "score": 67,
+   "status": "new",
+   "matched_keywords": [
+    "Azure",
+    "SQL",
+    "Python",
+    "Power BI",
+    "Git"
+   ],
+   "score_breakdown": {
+    "title": 15,
+    "skills": 14,
+    "location": 20,
+    "experience": 10,
+    "recency": 8,
+    "penalty": 0,
+    "location_label": "India",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": null,
+    "experience_eligible": true,
+    "age_days": 2
+   },
+   "first_seen": "2026-12-15T11:59:38+00:00",
+   "id": "ea3bfc4697a8",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167128400",
+   "apply_type": "company_site",
+   "apply_evidence": "Employer's careers portal (SmartRecruiters)",
+   "work_mode": ""
+  },
+  {
    "title": "Healthcare MicroSoft Fabric/ Azure Databricks_Senior Associate",
    "company": "PwC Acceleration Center India",
    "location": "Hyderabad, Telangana, India",
@@ -23271,7 +23521,7 @@
     "years_required": null,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 8
+    "age_days": 9
    },
    "first_seen": "2026-12-08T18:20:56+00:00",
    "id": "11d795c2201a",
@@ -23709,7 +23959,7 @@
     "years_required": null,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 27
+    "age_days": 28
    },
    "first_seen": "2026-11-19T11:37:30+00:00",
    "id": "25a3154ce02c",
@@ -24334,7 +24584,7 @@
     "years_required": 1,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 21
+    "age_days": 22
    },
    "first_seen": "2026-11-25T08:30:44+00:00",
    "id": "f9b45394334a",
@@ -25827,7 +26077,7 @@
     "years_required": 2,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 13
+    "age_days": 14
    },
    "first_seen": "2026-12-03T17:17:28+00:00",
    "id": "4414277aaeee",
