@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T00:03:04+00:00",
+ "generated_at": "2026-12-17T05:49:24+00:00",
  "sources_available": [
   "greenhouse",
   "lever",
@@ -14,50 +14,50 @@
   "role": "Azure Data Engineer"
  },
  "stats": {
-  "total": 867,
-  "new_this_run": 0,
-  "fetched_raw": 6622,
+  "total": 868,
+  "new_this_run": 1,
+  "fetched_raw": 6616,
   "by_source": {
-   "naukri": 415,
+   "naukri": 416,
    "linkedin": 442,
    "smartrecruiters": 8,
    "lever": 1,
    "ashby": 1
   },
   "dropped": {
-   "irrelevant_title": 6393,
+   "irrelevant_title": 6388,
    "location": 72,
-   "experience": 77,
+   "experience": 79,
    "walk_in": 0,
    "too_old": 1,
    "low_score": 0,
-   "duplicates": 47
+   "duplicates": 46
   },
   "source_runs": {
    "greenhouse": {
     "status": "ok",
-    "count": 5287,
-    "seconds": 3.3
+    "count": 5282,
+    "seconds": 1.9
    },
    "lever": {
     "status": "ok",
     "count": 474,
-    "seconds": 2.6
+    "seconds": 0.6
    },
    "ashby": {
     "status": "ok",
-    "count": 688,
-    "seconds": 0.3
+    "count": 687,
+    "seconds": 0.4
    },
    "smartrecruiters": {
     "status": "ok",
     "count": 23,
-    "seconds": 4.7
+    "seconds": 5.1
    },
    "jobspy": {
     "status": "ok",
     "count": 150,
-    "seconds": 87.0,
+    "seconds": 96.9,
     "warnings": [
      "linkedin 'azure data engineer': RuntimeError: LinkedIn response status code 429",
      "linkedin 'databricks data engineer': RuntimeError: LinkedIn response status code 429",
@@ -91,11 +91,11 @@
  },
  "state": {
   "last_fetched": {
-   "greenhouse": "2026-12-17T00:03:04+00:00",
-   "lever": "2026-12-17T00:03:04+00:00",
-   "ashby": "2026-12-17T00:03:04+00:00",
-   "smartrecruiters": "2026-12-17T00:03:04+00:00",
-   "jobspy": "2026-12-17T00:03:04+00:00",
+   "greenhouse": "2026-12-17T05:49:24+00:00",
+   "lever": "2026-12-17T05:49:24+00:00",
+   "ashby": "2026-12-17T05:49:24+00:00",
+   "smartrecruiters": "2026-12-17T05:49:24+00:00",
+   "jobspy": "2026-12-17T05:49:24+00:00",
    "remotive": "2026-10-25T11:25:57+00:00",
    "arbeitnow": "2026-10-25T11:25:57+00:00"
   }
@@ -778,56 +778,6 @@
    "work_mode": ""
   },
   {
-   "title": "Azure Data Engineer",
-   "company": "Optum",
-   "location": "Noida, Hyderabad, Gurugram, India",
-   "url": "https://www.naukri.com/job-listings-azure-data-engineer-optum-noida-hyderabad-gurugram-3-to-8-years-141226003613",
-   "source": "naukri",
-   "remote": false,
-   "posted_date": "2026-12-14T00:00:00+00:00",
-   "description_snippet": "Experience: 3+ Years Role: Azure Data Engineer Role Overview We are looking for a skilled Azure Data Engineer with hands-on experience in Azure Databricks, PySpark, SQL, and Azure Data Factory (ADF). The ideal candidate should have strong expertise in developing, optimizing, and maintaining scalable",
-   "score": 98,
-   "status": "new",
-   "matched_keywords": [
-    "ADF",
-    "Databricks",
-    "PySpark",
-    "ADLS Gen2",
-    "Azure",
-    "SQL",
-    "ETL/ELT",
-    "Spark",
-    "Data Warehousing",
-    "Delta Lake",
-    "Kafka"
-   ],
-   "score_breakdown": {
-    "title": 25,
-    "skills": 35,
-    "location": 20,
-    "experience": 10,
-    "recency": 8,
-    "penalty": 0,
-    "location_label": "Hyderabad",
-    "location_eligible": true,
-    "walk_in": false,
-    "walk_in_eligible": true,
-    "years_required": 3,
-    "years_max": 8,
-    "experience_eligible": true,
-    "age_days": 3
-   },
-   "first_seen": "2026-12-14T13:59:54+00:00",
-   "id": "9ea204c24f33",
-   "contact_emails": [],
-   "contact_people": [],
-   "outreach": {},
-   "apply_url": "https://www.naukri.com/job-listings-azure-data-engineer-optum-noida-hyderabad-gurugram-3-to-8-years-141226003613",
-   "apply_type": "unknown",
-   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
-   "work_mode": ""
-  },
-  {
    "title": "Azure Databricks Data Engineer",
    "company": "EXL",
    "location": "Gurugram, India",
@@ -943,6 +893,56 @@
    "contact_people": [],
    "outreach": {},
    "apply_url": "https://www.naukri.com/job-listings-data-engineer-lloyds-technology-centre-hyderabad-4-to-9-years-141226024387",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
+  },
+  {
+   "title": "Azure Data Engineer",
+   "company": "Optum",
+   "location": "Noida, Hyderabad, Gurugram, India",
+   "url": "https://www.naukri.com/job-listings-azure-data-engineer-optum-noida-hyderabad-gurugram-3-to-8-years-141226003613",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-14T00:00:00+00:00",
+   "description_snippet": "Experience: 3+ Years Role: Azure Data Engineer Role Overview We are looking for a skilled Azure Data Engineer with hands-on experience in Azure Databricks, PySpark, SQL, and Azure Data Factory (ADF). The ideal candidate should have strong expertise in developing, optimizing, and maintaining scalable",
+   "score": 98,
+   "status": "new",
+   "matched_keywords": [
+    "ADF",
+    "Databricks",
+    "PySpark",
+    "ADLS Gen2",
+    "Azure",
+    "SQL",
+    "ETL/ELT",
+    "Spark",
+    "Data Warehousing",
+    "Delta Lake",
+    "Kafka"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 35,
+    "location": 20,
+    "experience": 10,
+    "recency": 8,
+    "penalty": 0,
+    "location_label": "Hyderabad",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 3,
+    "years_max": 8,
+    "experience_eligible": true,
+    "age_days": 3
+   },
+   "first_seen": "2026-12-14T13:59:54+00:00",
+   "id": "9ea204c24f33",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-azure-data-engineer-optum-noida-hyderabad-gurugram-3-to-8-years-141226003613",
    "apply_type": "unknown",
    "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
    "work_mode": ""
@@ -4086,6 +4086,59 @@
    "apply_type": "unknown",
    "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
    "work_mode": "remote"
+  },
+  {
+   "title": "Immediate Hiring || Azure Data Engineer || Bangalore",
+   "company": "Quest Global",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-immediate-hiring-azure-data-engineer-bangalore-quest-global-bengaluru-4-to-6-years-171226012114",
+   "source": "naukri",
+   "remote": false,
+   "posted_date": "2026-12-17T00:00:00+00:00",
+   "description_snippet": "We are looking for Azure Data Engineer who can join in 10 days 4 Positions, Bangalore Location , Max CTC is 13 \"Passport is Mandatory\" (For Verification Purpose only) with below mandatory skills Azure python SQL ADLS Data Bricks Interested Candidates share below data to vidhya.manikandan@quest-globa",
+   "score": 92,
+   "status": "new",
+   "matched_keywords": [
+    "ADF",
+    "PySpark",
+    "ADLS Gen2",
+    "Azure",
+    "SQL",
+    "Python"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 27,
+    "location": 20,
+    "experience": 10,
+    "recency": 10,
+    "penalty": 0,
+    "location_label": "Bangalore",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": 4,
+    "years_max": 6,
+    "experience_eligible": true,
+    "age_days": 0
+   },
+   "first_seen": "2026-12-17T05:49:24+00:00",
+   "id": "45faeea77fa9",
+   "contact_emails": [
+    "vidhya.manikandan@quest-global.com"
+   ],
+   "contact_people": [
+    {
+     "email": "vidhya.manikandan@quest-global.com",
+     "name": "",
+     "source": ""
+    }
+   ],
+   "outreach": {},
+   "apply_url": "https://www.naukri.com/job-listings-immediate-hiring-azure-data-engineer-bangalore-quest-global-bengaluru-4-to-6-years-171226012114",
+   "apply_type": "unknown",
+   "apply_evidence": "Naukri page; the apply method isn't shown in the listing data",
+   "work_mode": ""
   },
   {
    "title": "Data Engineer",
