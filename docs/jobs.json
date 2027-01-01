@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T06:50:30+00:00",
+ "generated_at": "2027-01-01T17:22:23+00:00",
  "sources_available": [
   "greenhouse",
   "lever",
@@ -15,37 +15,37 @@
  },
  "stats": {
   "total": 762,
-  "new_this_run": 2,
-  "fetched_raw": 6404,
+  "new_this_run": 0,
+  "fetched_raw": 6406,
   "by_source": {
    "naukri": 349,
    "linkedin": 408,
    "smartrecruiters": 5
   },
   "dropped": {
-   "irrelevant_title": 6191,
+   "irrelevant_title": 6193,
    "location": 58,
-   "experience": 68,
+   "experience": 61,
    "walk_in": 0,
    "too_old": 1,
    "low_score": 0,
-   "duplicates": 70
+   "duplicates": 79
   },
   "source_runs": {
    "greenhouse": {
     "status": "ok",
-    "count": 5099,
-    "seconds": 2.6
+    "count": 5101,
+    "seconds": 3.4
    },
    "lever": {
     "status": "ok",
     "count": 473,
-    "seconds": 4.5
+    "seconds": 4.3
    },
    "ashby": {
     "status": "ok",
     "count": 661,
-    "seconds": 0.5,
+    "seconds": 0.3,
     "warnings": [
      "ashby/deel: HTTP 404"
     ],
@@ -54,12 +54,12 @@
    "smartrecruiters": {
     "status": "ok",
     "count": 21,
-    "seconds": 4.9
+    "seconds": 4.8
    },
    "jobspy": {
     "status": "ok",
     "count": 150,
-    "seconds": 82.5,
+    "seconds": 89.0,
     "warnings": [
      "linkedin 'azure data engineer': RuntimeError: LinkedIn response status code 429",
      "linkedin 'databricks data engineer': RuntimeError: LinkedIn response status code 429",
@@ -93,11 +93,11 @@
  },
  "state": {
   "last_fetched": {
-   "greenhouse": "2027-01-01T06:50:30+00:00",
-   "lever": "2027-01-01T06:50:30+00:00",
-   "ashby": "2027-01-01T06:50:30+00:00",
-   "smartrecruiters": "2027-01-01T06:50:30+00:00",
-   "jobspy": "2027-01-01T06:50:30+00:00",
+   "greenhouse": "2027-01-01T17:22:23+00:00",
+   "lever": "2027-01-01T17:22:23+00:00",
+   "ashby": "2027-01-01T17:22:23+00:00",
+   "smartrecruiters": "2027-01-01T17:22:23+00:00",
+   "jobspy": "2027-01-01T17:22:23+00:00",
    "remotive": "2026-10-25T11:25:57+00:00",
    "arbeitnow": "2026-10-25T11:25:57+00:00"
   }
@@ -1544,7 +1544,7 @@
     "years_required": 3,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 8
+    "age_days": 9
    },
    "first_seen": "2026-12-23T13:45:19+00:00",
    "id": "c944e0a3419f",
@@ -11841,7 +11841,7 @@
     "years_required": 3,
     "years_max": 6,
     "experience_eligible": true,
-    "age_days": 17
+    "age_days": 18
    },
    "first_seen": "2026-10-23T10:30:06+00:00",
    "id": "451e6e6903a9",
@@ -20856,7 +20856,7 @@
     "years_required": null,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 23
+    "age_days": 24
    },
    "first_seen": "2026-11-24T13:40:21+00:00",
    "id": "060335d68629",
@@ -22092,7 +22092,7 @@
     "years_required": null,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 23
+    "age_days": 24
    },
    "first_seen": "2026-12-08T18:20:56+00:00",
    "id": "11d795c2201a",
@@ -24079,7 +24079,7 @@
     "years_required": 3,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 16
+    "age_days": 17
    },
    "first_seen": "2026-12-15T11:59:38+00:00",
    "id": "ea3bfc4697a8",
@@ -24856,7 +24856,7 @@
     "years_required": 2,
     "years_max": null,
     "experience_eligible": true,
-    "age_days": 28
+    "age_days": 29
    },
    "first_seen": "2026-12-03T17:17:28+00:00",
    "id": "4414277aaeee",
