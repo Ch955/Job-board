@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T17:22:23+00:00",
+ "generated_at": "2027-01-01T23:35:16+00:00",
  "sources_available": [
   "greenhouse",
   "lever",
@@ -16,31 +16,31 @@
  "stats": {
   "total": 762,
   "new_this_run": 0,
-  "fetched_raw": 6406,
+  "fetched_raw": 6409,
   "by_source": {
    "naukri": 349,
    "linkedin": 408,
    "smartrecruiters": 5
   },
   "dropped": {
-   "irrelevant_title": 6193,
+   "irrelevant_title": 6196,
    "location": 58,
-   "experience": 61,
+   "experience": 62,
    "walk_in": 0,
    "too_old": 1,
    "low_score": 0,
-   "duplicates": 79
+   "duplicates": 78
   },
   "source_runs": {
    "greenhouse": {
     "status": "ok",
-    "count": 5101,
-    "seconds": 3.4
+    "count": 5104,
+    "seconds": 1.9
    },
    "lever": {
     "status": "ok",
     "count": 473,
-    "seconds": 4.3
+    "seconds": 2.1
    },
    "ashby": {
     "status": "ok",
@@ -54,12 +54,12 @@
    "smartrecruiters": {
     "status": "ok",
     "count": 21,
-    "seconds": 4.8
+    "seconds": 4.2
    },
    "jobspy": {
     "status": "ok",
     "count": 150,
-    "seconds": 89.0,
+    "seconds": 94.1,
     "warnings": [
      "linkedin 'azure data engineer': RuntimeError: LinkedIn response status code 429",
      "linkedin 'databricks data engineer': RuntimeError: LinkedIn response status code 429",
@@ -93,11 +93,11 @@
  },
  "state": {
   "last_fetched": {
-   "greenhouse": "2027-01-01T17:22:23+00:00",
-   "lever": "2027-01-01T17:22:23+00:00",
-   "ashby": "2027-01-01T17:22:23+00:00",
-   "smartrecruiters": "2027-01-01T17:22:23+00:00",
-   "jobspy": "2027-01-01T17:22:23+00:00",
+   "greenhouse": "2027-01-01T23:35:16+00:00",
+   "lever": "2027-01-01T23:35:16+00:00",
+   "ashby": "2027-01-01T23:35:16+00:00",
+   "smartrecruiters": "2027-01-01T23:35:16+00:00",
+   "jobspy": "2027-01-01T23:35:16+00:00",
    "remotive": "2026-10-25T11:25:57+00:00",
    "arbeitnow": "2026-10-25T11:25:57+00:00"
   }
@@ -21379,46 +21379,6 @@
    "work_mode": ""
   },
   {
-   "title": "Data Engineer-Data Platforms-Databricks",
-   "company": "IBM",
-   "location": "Kochi, Kerala, India",
-   "url": "https://www.linkedin.com/jobs/view/4490480099",
-   "source": "linkedin",
-   "remote": false,
-   "posted_date": "2026-12-30T00:00:00+00:00",
-   "description_snippet": "",
-   "score": 64,
-   "status": "new",
-   "matched_keywords": [
-    "Databricks"
-   ],
-   "score_breakdown": {
-    "title": 25,
-    "skills": 6,
-    "location": 20,
-    "experience": 5,
-    "recency": 8,
-    "penalty": 0,
-    "location_label": "India",
-    "location_eligible": true,
-    "walk_in": false,
-    "walk_in_eligible": true,
-    "years_required": null,
-    "years_max": null,
-    "experience_eligible": true,
-    "age_days": 2
-   },
-   "first_seen": "2026-11-17T15:58:10+00:00",
-   "id": "79fb2b612249",
-   "contact_emails": [],
-   "contact_people": [],
-   "outreach": {},
-   "apply_url": "https://www.linkedin.com/jobs/view/4490480099",
-   "apply_type": "unknown",
-   "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
-   "work_mode": ""
-  },
-  {
    "title": "Data Patterns - Engineer HDD",
    "company": "Data Patterns",
    "location": "Chennai, India",
@@ -21458,6 +21418,46 @@
    "apply_url": "https://datapatterns.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b338052952c5?from=all",
    "apply_type": "company_site",
    "apply_evidence": "Employer's careers portal (darwinbox.in)",
+   "work_mode": ""
+  },
+  {
+   "title": "Data Engineer-Data Platforms-Databricks",
+   "company": "IBM",
+   "location": "Kochi, Kerala, India",
+   "url": "https://www.linkedin.com/jobs/view/4490480099",
+   "source": "linkedin",
+   "remote": false,
+   "posted_date": "2026-12-30T00:00:00+00:00",
+   "description_snippet": "",
+   "score": 64,
+   "status": "new",
+   "matched_keywords": [
+    "Databricks"
+   ],
+   "score_breakdown": {
+    "title": 25,
+    "skills": 6,
+    "location": 20,
+    "experience": 5,
+    "recency": 8,
+    "penalty": 0,
+    "location_label": "India",
+    "location_eligible": true,
+    "walk_in": false,
+    "walk_in_eligible": true,
+    "years_required": null,
+    "years_max": null,
+    "experience_eligible": true,
+    "age_days": 2
+   },
+   "first_seen": "2026-11-17T15:58:10+00:00",
+   "id": "79fb2b612249",
+   "contact_emails": [],
+   "contact_people": [],
+   "outreach": {},
+   "apply_url": "https://www.linkedin.com/jobs/view/4490480099",
+   "apply_type": "unknown",
+   "apply_evidence": "LinkedIn page; the apply method isn't shown in the listing data",
    "work_mode": ""
   },
   {
